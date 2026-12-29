@@ -9,6 +9,16 @@ public class Fan extends Device {
         this.speed = 1;
     }
 
+    public int getSpeed() {
+        return speed;
+    }
+
+    public void setSpeed(int speed) {
+        if (speed >= 1 && speed <= 5) {
+            this.speed = speed;
+        }
+    }
+
     @Override
     public void controlDevice(Scanner input) {
         System.out.println("1. Turn ON\n2. Turn OFF\n3. Set Speed (1-5)");

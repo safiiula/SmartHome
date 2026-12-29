@@ -9,6 +9,14 @@ public class DoorLock extends Device {
         this.isLocked = true;
     }
 
+    public boolean isLocked() {
+        return isLocked;
+    }
+
+    public void setLocked(boolean locked) {
+        this.isLocked = locked;
+    }
+
     @Override
     public void controlDevice(Scanner input) {
         System.out.println("1. Lock\n2. Unlock");
