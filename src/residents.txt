@@ -1,0 +1,2 @@
+resident,1234
+SAFI,123

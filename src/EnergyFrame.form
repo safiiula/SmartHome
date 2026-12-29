@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="EnergyFrame">
+  <grid id="e0001" binding="mainPanel" layout-manager="BorderLayout" hgap="10" vgap="10">
+    <constraints>
+      <xy x="20" y="20" width="720" height="420"/>
+    </constraints>
+    <properties/>
+    <border type="empty">
+      <size top="12" left="14" bottom="12" right="14"/>
+    </border>
+    <children>
+      <grid id="e0002" layout-manager="FlowLayout" hgap="8" vgap="4" flow-align="0">
+        <constraints border-constraint="North"/>
+        <properties/>
+        <border type="none"/>
+        <children>
+          <component id="e0003" class="javax.swing.JLabel">
+            <constraints/>
+            <properties>
+              <text value="Hours/day:"/>
+            </properties>
+          </component>
+          <component id="e0004" class="javax.swing.JTextField" binding="hoursField">
+            <constraints/>
+            <properties>
+              <columns value="5"/>
+              <text value="6"/>
+            </properties>
+          </component>
+          <component id="e0005" class="javax.swing.JLabel">
+            <constraints/>
+            <properties>
+              <text value="Rate (PKR/kWh):"/>
+            </properties>
+          </component>
+          <component id="e0006" class="javax.swing.JTextField" binding="rateField">
+            <constraints/>
+            <properties>
+              <columns value="5"/>
+              <text value="45"/>
+            </properties>
+          </component>
+          <component id="e0007" class="javax.swing.JButton" binding="calcBtn">
+            <constraints/>
+            <properties>
+              <text value="Calculate"/>
+            </properties>
+          </component>
+        </children>
+      </grid>
+      <scrollpane id="e0008">
+        <constraints border-constraint="Center"/>
+        <properties/>
+        <border type="none"/>
+        <children>
+          <component id="e0009" class="javax.swing.JTable" binding="table">
+            <constraints/>
+            <properties/>
+          </component>
+        </children>
+      </scrollpane>
+      <component id="e0010" class="javax.swing.JLabel" binding="totalLabel">
+        <constraints border-constraint="South"/>
+        <properties>
+          <font size="13" style="1"/>
+          <foreground color="-14076323"/>
+          <text value=" "/>
+        </properties>
+      </component>
+    </children>
+  </grid>
+</form>

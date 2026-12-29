@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="DashboardFrame">
+  <grid id="d0001" binding="mainPanel" layout-manager="BorderLayout" hgap="0" vgap="0">
+    <constraints>
+      <xy x="20" y="20" width="820" height="480"/>
+    </constraints>
+    <properties>
+      <background color="-658518"/>
+    </properties>
+    <border type="none"/>
+    <children>
+      <grid id="d0002" binding="sidebar" layout-manager="GridLayoutManager" row-count="8" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+        <margin top="20" left="14" bottom="20" right="14"/>
+        <constraints border-constraint="West">
+          <preferred-size width="200" height="-1"/>
+        </constraints>
+        <properties>
+          <background color="-14076323"/>
+        </properties>
+        <border type="none"/>
+        <children>
+          <component id="d0003" class="javax.swing.JLabel" binding="brandLabel">
+            <constraints>
+              <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <font size="18" style="1"/>
+              <foreground color="-1"/>
+              <text value="Smart Home"/>
+            </properties>
+          </component>
+          <component id="d0004" class="javax.swing.JLabel" binding="userLabel">
+            <constraints>
+              <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <font size="12"/>
+              <foreground color="-3598616"/>
+              <text value="user"/>
+            </properties>
+          </component>
+          <component id="d0005" class="javax.swing.JButton" binding="devicesBtn">
+            <constraints>
+              <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-13874410"/>
+              <foreground color="-1"/>
+              <focusPainted value="false"/>
+              <text value="Devices &amp; Control"/>
+            </properties>
+          </component>
+          <component id="d0006" class="javax.swing.JButton" binding="energyBtn">
+            <constraints>
+              <grid row="3" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-13874410"/>
+              <foreground color="-1"/>
+              <focusPainted value="false"/>
+              <text value="Energy Monitor"/>
+            </properties>
+          </component>
+          <component id="d0007" class="javax.swing.JButton" binding="logsBtn">
+            <constraints>
+              <grid row="4" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-13874410"/>
+              <foreground color="-1"/>
+              <focusPainted value="false"/>
+              <text value="Activity Logs"/>
+            </properties>
+          </component>
+          <component id="d0008" class="javax.swing.JButton" binding="refreshBtn">
+            <constraints>
+              <grid row="5" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-13874410"/>
+              <foreground color="-1"/>
+              <focusPainted value="false"/>
+              <text value="Refresh"/>
+            </properties>
+          </component>
+          <vspacer id="d0009">
+            <constraints>
+              <grid row="6" column="0" row-span="1" col-span="1" vsize-policy="6" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false"/>
+            </constraints>
+          </vspacer>
+          <component id="d0010" class="javax.swing.JButton" binding="logoutBtn">
+            <constraints>
+              <grid row="7" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-7197203"/>
+              <foreground color="-1"/>
+              <focusPainted value="false"/>
+              <text value="Logout"/>
+            </properties>
+          </component>
+        </children>
+      </grid>
+      <grid id="d0011" binding="contentPanel" layout-manager="GridLayoutManager" row-count="4" column-count="3" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+        <margin top="22" left="22" bottom="22" right="22"/>
+        <constraints border-constraint="Center"/>
+        <properties/>
+        <border type="none"/>
+        <children>
+          <component id="d0012" class="javax.swing.JLabel" binding="headingLabel">
+            <constraints>
+              <grid row="0" column="0" row-span="1" col-span="3" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <font size="21" style="1"/>
+              <foreground color="-14076323"/>
+              <text value="Home Overview Dashboard"/>
+            </properties>
+          </component>
+          <component id="d0013" class="javax.swing.JLabel" binding="accessNoteLabel">
+            <constraints>
+              <grid row="1" column="0" row-span="1" col-span="3" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <font size="12"/>
+              <foreground color="-8355712"/>
+              <text value="access note"/>
+            </properties>
+          </component>
+          <grid id="d0014" layout-manager="BorderLayout" hgap="0" vgap="6">
+            <constraints>
+              <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1"/>
+            </properties>
+            <border type="line" color="-2695448"/>
+            <children>
+              <component id="d0015" class="javax.swing.JLabel">
+                <constraints border-constraint="North"/>
+                <properties>
+                  <font size="13" style="1"/>
+                  <foreground color="-8355712"/>
+                  <text value="Total Devices"/>
+                </properties>
+              </component>
+              <component id="d0016" class="javax.swing.JLabel" binding="totalLabel">
+                <constraints border-constraint="Center"/>
+                <properties>
+                  <font size="28" style="1"/>
+                  <foreground color="-14076323"/>
+                  <text value="0"/>
+                </properties>
+              </component>
+            </children>
+          </grid>
+          <grid id="d0017" layout-manager="BorderLayout" hgap="0" vgap="6">
+            <constraints>
+              <grid row="2" column="1" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1"/>
+            </properties>
+            <border type="line" color="-2695448"/>
+            <children>
+              <component id="d0018" class="javax.swing.JLabel">
+                <constraints border-constraint="North"/>
+                <properties>
+                  <font size="13" style="1"/>
+                  <foreground color="-8355712"/>
+                  <text value="Devices ON"/>
+                </properties>
+              </component>
+              <component id="d0019" class="javax.swing.JLabel" binding="onLabel">
+                <constraints border-constraint="Center"/>
+                <properties>
+                  <font size="28" style="1"/>
+                  <foreground color="-14076323"/>
+                  <text value="0"/>
+                </properties>
+              </component>
+            </children>
+          </grid>
+          <grid id="d0020" layout-manager="BorderLayout" hgap="0" vgap="6">
+            <constraints>
+              <grid row="2" column="2" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1"/>
+            </properties>
+            <border type="line" color="-2695448"/>
+            <children>
+              <component id="d0021" class="javax.swing.JLabel">
+                <constraints border-constraint="North"/>
+                <properties>
+                  <font size="13" style="1"/>
+                  <foreground color="-8355712"/>
+                  <text value="Locked Doors"/>
+                </properties>
+              </component>
+              <component id="d0022" class="javax.swing.JLabel" binding="lockedLabel">
+                <constraints border-constraint="Center"/>
+                <properties>
+                  <font size="28" style="1"/>
+                  <foreground color="-14076323"/>
+                  <text value="0 / 0"/>
+                </properties>
+              </component>
+            </children>
+          </grid>
+          <grid id="d0023" layout-manager="FlowLayout" hgap="10" vgap="10" flow-align="0">
+            <constraints>
+              <grid row="3" column="0" row-span="1" col-span="3" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1"/>
+            </properties>
+            <border type="etched" title-resource-bundle="" title="Quick Scenes"/>
+            <children>
+              <component id="d0024" class="javax.swing.JButton" binding="lightsOffBtn">
+                <constraints/>
+                <properties>
+                  <text value="All Lights Off"/>
+                </properties>
+              </component>
+              <component id="d0025" class="javax.swing.JButton" binding="lockDoorsBtn">
+                <constraints/>
+                <properties>
+                  <text value="Lock All Doors"/>
+                </properties>
+              </component>
+              <component id="d0026" class="javax.swing.JButton" binding="saveBtn">
+                <constraints/>
+                <properties>
+                  <text value="Save to devices.txt"/>
+                </properties>
+              </component>
+            </children>
+          </grid>
+        </children>
+      </grid>
+    </children>
+  </grid>
+</form>
