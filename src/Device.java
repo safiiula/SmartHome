@@ -28,6 +28,12 @@ public abstract class Device {
         return name;
     }
 
+    public void setName(String name) {
+        if (name != null && !name.trim().isEmpty()) {
+            this.name = name.trim();
+        }
+    }
+
     public abstract void displayStatus();
 
     public abstract void controlDevice(Scanner input);

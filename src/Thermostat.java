@@ -9,6 +9,16 @@ public class Thermostat extends Device {
         this.temperature = 22;
     }
 
+    public int getTemperature() {
+        return temperature;
+    }
+
+    public void setTemperature(int temperature) {
+        if (temperature >= 16 && temperature <= 30) {
+            this.temperature = temperature;
+        }
+    }
+
     @Override
     public void controlDevice(Scanner input) {
         System.out.println("1. Turn ON\n2. Turn OFF\n3. Set Temperature");

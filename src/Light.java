@@ -9,6 +9,16 @@ public class Light extends Device {
         this.brightness = 50;
     }
 
+    public int getBrightness() {
+        return brightness;
+    }
+
+    public void setBrightness(int brightness) {
+        if (brightness >= 0 && brightness <= 100) {
+            this.brightness = brightness;
+        }
+    }
+
     @Override
     public void controlDevice(Scanner input) {
         System.out.println("1. Turn ON\n2. Turn OFF\n3. Set Brightness");
