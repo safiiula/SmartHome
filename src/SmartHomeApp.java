@@ -9,7 +9,7 @@ public class SmartHomeApp {
         int option = 0;
         do {
             System.out.println("\n--- Smart Home Controller ---");
-            System.out.println("1. Add Device\n2. Remove Device\n3. List Devices\n4. Control Device");
+            System.out.println("1.  Device\n2. Remove Device\n3. List Devices\n4. Control Device");
             System.out.println("5. Save Devices\n6. Load Devices\n7. Exit");
             System.out.print("Choose option: ");
             try {
